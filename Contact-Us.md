@@ -1,12 +1,12 @@
 ## Need help with Pass Man?
-You've come to the right place! The form below sends an email to our support staff.
+You've come to the right place!  
+If you have encountered a problem while using our application, please contact us via email at lvl7_pwmanagement@gmail.com. If possible, please include as much of the following information as you can:
 
-* Please provide us with as much information as possible.
-* Include any screenshots or links that are related to your problem.
+* A short description of what happened.
+* What part of the app you were on when the problem occurred?
+* A screenshot of the problem; include as much of the screen as you can.
 
-Send your email to us at: lvl7_pwmanagement@gmail.com
-
-Developers:
-Nhuc Chau - chaunhuc@hawaii.edu
-Nicole Isoda - nisoda@hawaii.edu
-Lauren Ogawa - logawa21@hawaii.edu
+Developers:  
+Nhuc Chau - chaunhuc@hawaii.edu  
+Nicole Isoda - nisoda@hawaii.edu  
+Lauren Ogawa - logawa21@hawaii.edu  
