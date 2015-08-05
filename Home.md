@@ -1,4 +1,4 @@
-Welcome to Level 7's Pass Man wiki!
+# Welcome to Level 7's Pass Man wiki!
 
 You have probably heard of usernames and passwords. It exists everywhere: on the computer and ranging from logging into your computer to logging into websites such as Facebook. How do you keep track of all of this information while staying secure? Why, with Level 7's Pass Man application of course!
 
