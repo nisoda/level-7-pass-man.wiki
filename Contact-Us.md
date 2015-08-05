@@ -6,9 +6,6 @@ You've come to the right place! The form below sends an email to our support sta
 <form>
 First name:<br>
 <input type="text" name="firstname">
-<br>
-Last name:<br>
-<input type="text" name="lastname">
 </form>
 Send your email to us at: lvl7_pwmanagement@gmail.com
 
