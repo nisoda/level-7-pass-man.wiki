@@ -9,8 +9,8 @@ Level 7 has used the following tools to create the Pass Man application. For bes
 Once you have installed the aforementioned applications we can begin the set-up process.  
 
 **MySQL Server**  
-Open MySQL Server and create a connection called **passman** and set the root password to **password**.  
-You then want to create a database user called **passmandb** with the password **passmandb**.
+Open MySQL Server and create a connection called _passman_ and set the root password to _password_.  
+You then want to create a database user called _passmandb_ with the password _passmandb_.
 
 **MySQL Workbench**  
 Open MySQL Workbench and sign in to the connection you just created above.  
@@ -29,10 +29,27 @@ If there are any problems please contact us via the Contact Us page.
 
 ## 3. Run the Application  
 In Eclipse, there is a toolbar. In the toolbar there should be a green play button (green circle with a white triangle in the center). If you hover over this button, a small text box should appear briefly with the word 'Run'. Click this button.  
-The Pass Man application should start.  
+The Pass Man application should start and this is what it should look like.  
+![](http://i1081.photobucket.com/albums/j357/Lauren_Ogawa/Screen%20Shot%202015-08-07%20at%207.22.21%20PM_zpsqp1bi998.png)
 
-Need to finish the rest of the user guide on how to use the application.
+**Registering**  
+In order to register simply type your desired username and password into the fields and click the 'Register' button. Your account will be automatically created and you can log in immediately.  
 
-This is just a placeholder for the following:
+**Logging In**  
+Input your username and password into the appropriate fields and click the 'Login' button. It should take you to the following page.  
 
-The User Guide should describe step by step how to use your program, given the code in the GitHub directory. This should be easy to follow, even for fairly non-technical people. Include screenshots.
+![](http://i1081.photobucket.com/albums/j357/Lauren_Ogawa/Screen%20Shot%202015-08-07%20at%207.17.38%20PM_zpstucejxzi.png)
+
+From here you can access your password for an account, by simply by clicking on a row. The application will automatically copy the password to your computer's clipboard and you can paste it into the appropriate field for that account.  
+  
+**Add A New Site**  
+To add a new site, click the 'Add' button and the following pop-up should appear. Input the appropriate information into the fields. Once you are done, click the 'Ok' button to add the new site.  
+If at anytime you decide not to add the site, simply click the 'Cancel' button or the leftmost button at the top of the pop-up.  
+![](http://i1081.photobucket.com/albums/j357/Lauren_Ogawa/Screen%20Shot%202015-08-07%20at%207.18.01%20PM_zpsrez80vat.png)  
+
+**Deleting A Site**  
+To delete a site, simply select the site you wish to get rid of. Then click the 'Delete' button. The site should be deleted immediately from the list.  
+
+**Searching**  
+To search, simply type what you are looking for in the the text box at the top of the application. Then click the 'Search' button and the application will look for the input. You can search for both websites and usernames. Here is a sample of what a simple search of website would look like:  
+![](http://i1081.photobucket.com/albums/j357/Lauren_Ogawa/Screen%20Shot%202015-08-07%20at%207.53.43%20PM_zpslljcgwhu.png)
