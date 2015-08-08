@@ -1,7 +1,7 @@
 ## Need help with Pass Man?
 You've come to the right place! 
 
-**Give us some feedback!**
+**Give us some feedback!**  
 Feel free to contact us at lvl7.pwmanagement@gmail.com. We're always open to comments and suggestions.
 
 **Report a Problem**  
