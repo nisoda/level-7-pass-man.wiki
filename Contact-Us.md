@@ -1,6 +1,9 @@
 ## Need help with Pass Man?
 You've come to the right place! 
 
+**Give us some feedback!**
+Feel free to contact us at lvl7.pwmanagement@gmail.com. We're always open to comments and suggestions.
+
 **Report a Problem**  
 If you have encountered a problem while using our application, please contact us via email at lvl7.pwmanagement@gmail.com. If possible, please include as much of the following information as you can:
 
